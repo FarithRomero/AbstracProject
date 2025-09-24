@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8" ?>
+
+<component name="NavigationManager" extends="Group">
+	<interface>
+		<function name="showView" />
+		<function name="setFocusToCurrentView" />
+		<function name="showLastVisibleView" />
+		<function name="getCurrentView" />
+	</interface>
+
+	<script type="text/brightscript" uri="NavigationManager.brs" />
+
+	<children>
+		<Group
+            id="viewsContainer"/>
+	</children>
+</component>

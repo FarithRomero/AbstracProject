@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<component name="Badge" extends="Poster">
+	<interface>
+		<field id="font" type="node" alias="textLabel.font" />
+		<field id="text" type="string" onChange="onTextChanged" />
+		<field id="color" type="string" alias="textLabel.color" />
+		<field id="fieldId" type="string" alias="fieldIdLabel.text" />
+	</interface>
+
+	<script type="text/brightscript" uri="Badge.brs" />
+	<script type="text/brightscript" uri="pkg:/source/utils/FormatUtils.brs" />
+
+	<children>
+		<LayoutGroup
+			layoutDirection="horiz"
+			itemSpacings="[10]">
+			<Rectangle
+				id="fieldId"
+				width="27"
+				height="22"
+				color="#615e5eff">
+				<Label
+					id="fieldIdLabel"
+					width="26"
+					font="font:TinyBoldSystemFont"
+					color="#b4b0b0ff"
+					horizAlign="center" />
+			</Rectangle>
+			<Label
+				id="textLabel"
+				color="#b20710"
+				horizAlign="center" />
+            </LayoutGroup>
+	</children>
+</component>

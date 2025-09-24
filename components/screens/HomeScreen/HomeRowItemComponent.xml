@@ -1,0 +1,24 @@
+<component name = "HomeRowItemComponent" extends = "Group" >
+
+    <script type="text/brightscript" uri="HomeRowItemComponent.brs" />
+
+    <interface >
+        <field id = "itemContent" type = "node" onChange = "showcontent" />
+        <field id = "rowFocusPercent" type = "float" onChange = "showrowfocus" />
+    </interface>
+
+    <children >
+        <Poster
+            id="itemPoster"
+            translation="[0,0]"
+            width="210"
+            height="295">
+        <Rectangle
+            id = "itemMask"
+            width = "512102"
+            height = "295"
+            color = "0x101010FF"
+            opacity = "0.75" />
+        </Poster>
+    </children>
+</component>

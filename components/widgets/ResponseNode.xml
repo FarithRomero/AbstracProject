@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<component name="ResponseNode" extends="ContentNode">
+    <interface>
+        <field id="response" type="array" alwaysNotify="true" />
+	</interface>
+</component>

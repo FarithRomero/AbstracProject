@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8" ?>
+
+<component name="MainScene" extends="Scene">
+    <interface>
+        <function name="handleTransport" />
+    </interface>
+
+    <script type="text/brightscript" uri="MainScene.brs" />
+    <script type="text/brightscript" uri="pkg:/source/utils/FormatUtils.brs" />
+
+    <children>
+        <Poster
+            id="splash"
+            uri="pkg:/images/splash_hd.png"
+            width="1920"
+            height="1080"
+            translation="[0, 0]"
+            loadWidth="1920"
+            loadHeight="1080"
+            loadDisplayMode="scaleToFill"/>
+        <Poster
+            id="mainBackgorund"
+            uri="pkg:/images/mainBackground.webp"
+            width="1920"
+            height="1080"
+            visible="false"
+            translation="[0, 0]"
+            loadWidth="1920"
+            loadHeight="1080"
+            loadDisplayMode="scaleToFill"/>
+        <NavigationManager
+            id="navigationManager"/>
+    </children>
+</component>

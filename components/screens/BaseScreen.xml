@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<component name="BaseScreen" extends="Group">
+    <script type="text/brightscript" uri="BaseScreen.brs" />
+    <script type="text/brightscript" uri="pkg:/source/utils/FormatUtils.brs" />
+
+    <interface>
+        <field id="data" type="array" alwaysNotify="true" />
+        <field id="loadStatus" type="string" alwaysNotify="true" onChange="onLoadStatusChanged" />
+        <function name="handleScreenTransport"/>
+    </interface>
+
+    <children>
+    </children>
+</component>

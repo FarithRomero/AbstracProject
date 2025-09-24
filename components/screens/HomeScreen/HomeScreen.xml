@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8" ?>
+
+<component name="HomeScreen" extends="BaseScreen">
+
+    <script type="text/brightscript" uri="HomeScreen.brs" />
+    <script type="text/brightscript" uri="pkg:/components/models/viewmodels/HomeViewModel.brs" />
+    <script type="text/brightscript" uri="pkg:/components/controllers/SeasonsFetcherController.brs" />
+    <script type="text/brightscript" uri="pkg:/components/models/viewmodels/ShowDetailsViewModel.brs" />
+
+    <children>
+        <Poster
+            id="movieBackground"
+            width="1213"
+            height="1080"
+            opacity="0.1"
+            translation="[0,0]"
+            loadWidth="1213"
+            loadHeight="1080"
+            loadDisplayMode="scaleToFill"/>
+        <Poster
+            id="moviePoster"
+            width="806"
+            height="1080"
+            translation="[1113,0]"
+            loadWidth="806"
+            loadHeight="1080"
+            loadDisplayMode="scaleToFill" />
+        <Poster
+            id="scrim"
+            uri="pkg:/images/bottomScrim.png"
+            width="1920"
+            height="1080"
+            translation="[0,0]" />
+        <LayoutGroup
+            itemSpacings="[14]"
+            layoutDirection="vert"
+            horizAlignment="left"
+            vertAlignment="top"
+            translation="[142, 350]" >
+            <Label
+                id="generes"
+                height="24"
+                width="0"
+                color="#f5f5f1"
+                font="font:TinyBoldSystemFont"
+                horizAlign="left"
+                vertAlign="center"/>
+            <Label
+                id="title"
+                width="398"
+                font="font:ExtraLargeBoldSystemFont"
+                horizAlign="left"
+                vertAlign="top"
+                lineSpacing="0"
+                maxLines="3"
+                wrap="true"/>
+            <LayoutGroup
+                layoutDirection="horiz"
+                itemSpacings="[10]">
+                <Badge
+                    id="network"
+                    fieldId="N"
+                    color="#ffffffff"
+                    font="font:TinyBoldSystemFont" />
+                <Badge
+                    id="rating"
+                    fieldId="R"
+                    font="font:TinyBoldSystemFont" />
+            </LayoutGroup>
+        </LayoutGroup>
+        <RowList
+            id="contentRowlist"
+            translation="[142, 680]"
+            itemComponentName="HomeRowItemComponent"
+            numRows="1"
+            itemSize="[1686, 296]"
+            rowItemSpacing = "[[40, 0]]"
+            rowItemSize="[[210, 295]]"/>
+    </children>
+</component>

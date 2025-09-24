@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8" ?>
+
+<component name="DataService" extends="Task">
+    <script type="text/brightscript" uri="DataService.brs" />
+    <script type="text/brightscript" uri="pkg:/source/utils/FormatUtils.brs" />
+
+    <interface>
+        <field id="response" type="array" alwaysNotify="true" />
+        <function name="setRequest" />
+        <function name="parseApiResponseToModel" />
+    </interface>
+
+    <children>
+    </children>
+</component>

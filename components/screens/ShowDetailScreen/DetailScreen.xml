@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<component name="DetailScreen" extends="BaseScreen">
+	<script type="text/brightscript" uri="DetailScreen.brs" />
+    <script type="text/brightscript" uri="pkg:/components/models/viewmodels/VideoViewModel.brs" />
+    <script type="text/brightscript" uri="pkg:/components/models/viewmodels/ShowDetailsViewModel.brs" />
+
+	<children>
+        <Rectangle
+            width="1601"
+			height="781"
+            opacity="0.06"
+            translation="[150, 150]"
+            color="#d1cfcfff"/>
+		<LayoutGroup
+			layoutDirection="vert"
+			horizAlignment="center"
+			vertAlignment="top"
+			itemSpacings="[5]"
+			translation="[973, 180]">
+			<LayoutGroup
+				layoutDirection="horiz"
+				itemSpacings="[40]">
+				<MaskGroup
+					masksize="[210, 295]"
+					maskOffset="[0, 0]"
+					maskuri="pkg:/images/rectangle_mask.png" >
+					<Poster
+						id="image"
+						width="210"
+						height="295"
+						loadWidth="210"
+						loadHeight="295"
+						loadDisplayMode="scaleToFill"  />
+				</MaskGroup>
+				<LayoutGroup
+					layoutDirection="vert"
+					itemSpacings="[25]">
+					<Label
+						id="title"
+						color="#FFD966"
+						font="font:ExtraLargeBoldSystemFont" />
+					<LayoutGroup
+						layoutDirection="horiz"
+						itemSpacings="[15]">
+							<Badge
+								id="network"
+								fieldId="N"
+								font="font:TinyBoldSystemFont" />
+							<Badge
+								id="rating"
+								fieldId="R"
+								font="font:TinyBoldSystemFont" />
+					</LayoutGroup>
+					<Label
+						id="genres"
+						font="font:TinySystemFont" />
+					<Button
+						id="playButton"/>
+					<Label
+						id="description"
+						font="font:TinyBoldSystemFont"
+						width="1100"
+						color="#DEDEDE"
+						maxLines="4"
+						wrap="true" />
+				</LayoutGroup>
+			</LayoutGroup>
+			<PosterGrid
+				id="seasonsGrid"
+				itemSize="[185, 250]"
+				itemSpacing="[ 20, 0]"
+				numColumns="7"
+				rowSpacing="200"
+				columnSpacing="200"/>
+		</LayoutGroup>
+
+	</children>
+</component>

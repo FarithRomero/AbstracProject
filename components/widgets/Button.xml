@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<component name="Button" extends="Poster">
+	<interface>
+	</interface>
+
+	<script type="text/brightscript" uri="Button.brs" />
+
+	<children>
+		<Poster
+			id="backGround"
+			width="150"
+			height="56"
+			uri="pkg:/images/ButtonBackground.png">
+			<Poster
+			id="buttonIcon"
+				width="150"
+				height="53"
+				uri="pkg:/images/PlayIcon.png"/>
+		</Poster>
+	</children>
+</component>
